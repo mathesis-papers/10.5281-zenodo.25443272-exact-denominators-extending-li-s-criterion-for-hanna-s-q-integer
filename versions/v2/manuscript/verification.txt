@@ -1,0 +1,3 @@
+All common denominators and prime-cycle residues agree through degree 24.
+686 grid series and the fractional variant of A155210.
+OEIS A181316 degrees 0-10 and A180606 degrees 0-11 agree.

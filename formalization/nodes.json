@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hanna181316:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S1/Recurrence/Algebraic/HannaA181316Integrality.lean#L228"
+      },
+      "lineage": "collected:hanna181316:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hanna181316",
+      "scope": "in_scope",
+      "statement": "Let \\(B=\\{p\\text{ prime}:p\\mid u-v,\\ p\\nmid c\\}\\).\nFor \\(N\\ge0\\) the least positive integer \\(D_N\\) making \\(D_N f_j\\)\nintegral for every \\(0\\le j\\le N\\) is\n\\[\n D_N=\\prod_{\\substack{p\\in B\\\\p\\le N}}p^{\\nu_p(N!)} .\n\\]\nFor \\(p\\in B\\), the reduced denominator of \\(f_{kp}\\) contains exactly\n\\(p^{\\nu_p((kp)!)}\\) as its \\(p\\)-part for every \\(k\\ge1\\).\nThus \\(F\\) is integral exactly when \\(B\\) is empty. Otherwise the first\nfractional coefficient occurs in degree \\(\\min B\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "hanna181316"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hanna181316:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S1/Recurrence/Algebraic/HannaA181316Integrality.lean#L228"
+      },
+      "lineage": "collected:hanna181316:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hanna181316",
+      "scope": "in_scope",
+      "statement": "For \\(v=1,u=q,c=q-1\\), both \\(e(n)=n-1\\) and \\(e(n)=n\\)\ngive integral series for all integer \\(q\\).\nFor \\(e(n)=n\\) and \\(c=1\\), the common denominators through degree \\(N\\)\nat \\(q=3,4\\) are respectively \\(2^{\\nu_2(N!)}\\) and \\(3^{\\nu_3(N!)}\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture",
+      "toolchain": null,
+      "version": 2,
+      "work": "hanna181316"
+    }
+  ]
+}

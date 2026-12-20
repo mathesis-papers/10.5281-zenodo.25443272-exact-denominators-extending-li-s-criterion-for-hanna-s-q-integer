@@ -1,0 +1,214 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Formal series; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+
+\title{Exact Denominators Extending Li's Criterion\\
+for Hanna's \(q\)-Integer Integrality Conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend Wentao Li's multiplier criterion \cite[15 November 2026,
+\texttt{integral\_iff}]{li} for Paul D. Hanna's integrality conjecture
+(OEIS A181316, revision 1, Comments \cite{h}) by determining the least
+common denominator through every degree.
+For two integer bases, each prime dividing their difference and missing
+from the multiplier contributes its full power in the factorial of the
+degree bound. All other primes cancel by the Dold congruences.
+Conjugation by a prime cycle proves sharpness.
+\end{abstract}
+
+\section{Which denominators survive?}
+Hanna's conjecture \cite{h} states that for every integer \(q>1\),
+\[
+ \exp\!\left(\sum_{n\ge1}(q-1)
+ \left(\frac{q^n-1}{q-1}\right)^{n-1}\frac{x^n}{n}\right)
+ \in 1+x\mathbb Z[[x]].
+\]
+Li \cite{li} proved that replacing the outer \(q-1\) by an integer \(c\)
+preserves integrality precisely when every prime dividing \(q-1\) divides
+\(c\). We ask how large the denominators become when this condition fails.
+
+For \(u,v,c\in\mathbb Z\) and \(n\ge1\), put
+\[
+ S_n(u,v)=\sum_{j=0}^{n-1}u^{n-1-j}v^j,\qquad
+ b_n=cS_n(u,v)^{e(n)},\qquad
+ F(x)=\exp\!\left(\sum_{n\ge1} b_n\frac{x^n}{n}\right)
+      =\sum_{n\ge0} f_n x^n .
+\]
+All series are formal over \(\mathbb Q\), with \(0^0=1\).
+Following Li's exponent condition, let \(e(n)\) be nonnegative integers,
+positive for \(n\ge2\), satisfying, for every prime \(p\) and \(n\ge1\),
+\begin{equation}\label{ex}
+ e(pn)\equiv e(n)\pmod{(p-1)p^{\nu_p(n)}} .
+\end{equation}
+Here \(\nu_p(n)\) counts factors of \(p\) in \(n\).
+Both \(n-1\) and \(n\) satisfy \eqref{ex} since their increments are
+\((p-1)n\).
+
+\begin{theorem}\label{th}
+Let \(B=\{p\text{ prime}:p\mid u-v,\ p\nmid c\}\).
+For \(N\ge0\) the least positive integer \(D_N\) making \(D_N f_j\)
+integral for every \(0\le j\le N\) is
+\[
+ D_N=\prod_{\substack{p\in B\\p\le N}}p^{\nu_p(N!)} .
+\]
+For \(p\in B\), the reduced denominator of \(f_{kp}\) contains exactly
+\(p^{\nu_p((kp)!)}\) as its \(p\)-part for every \(k\ge1\).
+Thus \(F\) is integral exactly when \(B\) is empty. Otherwise the first
+fractional coefficient occurs in degree \(\min B\).
+\end{theorem}
+
+\section{Proof of Theorem~\ref{th}}
+\subsection*{Primes outside \(B\)}
+Fix \(p\notin B\). Write \(n=p^a t\) with \(p\nmid t\), and abbreviate
+\(S_j=S_j(u,v)\). We adapt Li's congruence argument \cite{li} to show
+\begin{equation}\label{dold}
+ b_{pn}\equiv b_n\pmod {p^{a+1}} .
+\end{equation}
+The polynomial identities
+\[
+ (u-v)S_m=u^m-v^m,\qquad S_{mr}=S_m S_r(u^m,v^m)
+\]
+follow by telescoping and grouping terms. If \(p\mid u-v\), then
+\(p\mid S_p(u,v)\) since the \(p\) summands are equal modulo \(p\).
+Iterating the second identity gives \(p^a\mid S_n\), each new factor
+\(S_p(u^{tp^i},v^{tp^i})\) contributing a factor of \(p\).
+Likewise \(p^{a+1}\mid S_{pn}\). Now \(p\mid c\), so both sides of
+\eqref{dold} vanish, using \(e(n)\ge1\) for \(n\ge2\) and \(b_1=c\).
+
+Suppose \(p\nmid u-v\). For every integer \(z\),
+\(z^{pn}\equiv z^n\bmod p^{a+1}\).
+Indeed, start with Fermat's congruence at \(z^t\) and raise both sides
+to the \(p\)th power \(a\) times. Each step gains a power of \(p\)
+since \(A^p-C^p=(A-C)S_p(A,C)\) whenever \(A\equiv C\bmod p\).
+Apply this to both bases and cancel \(u-v\) to get
+\(S_{pn}\equiv S_n\bmod p^{a+1}\).
+For a unit \(S_n\) modulo \(p\), Euler's theorem and \eqref{ex}
+allow the change of exponent. If \(p\mid S_n\), then
+\(u^t\equiv u^n\equiv v^n\equiv v^t\bmod p\), so \(p\mid S_t\).
+The preceding factorization at the congruent bases \(u^t,v^t\)
+gives \(p^a\mid S_{p^a}(u^t,v^t)\). Hence \(p^{a+1}\mid S_n\)
+and the same holds for \(S_{pn}\). Since \(S_1=1\), both exponents
+are positive in this case. This proves \eqref{dold}.
+
+For clarity, the local Euler product argument behind the Dold criterion
+\cite[Theorem~2.5 and Lemma~2.6]{d} works one prime at a time. Put
+\(h_m=m^{-1}\sum_{d\mid m}\mu(m/d)b_d\), with \(\mu\) the M\"obius function.
+If \(m=p^rs\), \(r\ge1\), \(p\nmid s\), then
+\[
+ m h_m=\sum_{d\mid s}\mu(s/d)(b_{p^r d}-b_{p^{r-1}d})\equiv0\pmod{p^r}
+\]
+by \eqref{dold}. Thus every \(h_m\) has denominator prime to \(p\),
+also when \(p\nmid m\). Inverting the divisor sum gives
+\(b_n=\sum_{m\mid n}m h_m\), so comparison of formal logarithms gives
+\(F=\prod_{m\ge1}(1-x^m)^{-h_m}\).
+For each \(j\), \(\binom{-h_m}{j}\) has denominator prime to \(p\).
+Indeed, replace \(-h_m\) by a nonnegative integer congruent to it
+modulo \(p^{1+\nu_p(j!)}\), possible by inverting its denominator.
+The falling products agree modulo this power, so division by \(j!\)
+leaves a difference divisible by \(p\) in the rationals with denominator
+prime to \(p\). The integer binomial coefficient gives the claim.
+Only finitely many factors affect each degree, so \(p\) divides no
+coefficient denominator.
+
+\subsection*{Primes in \(B\)}
+For any integer weights \(b_j\), set \(T_n=n!f_n\).
+Then \(T_0=1\), and \(T_n\) is the sum over permutations of \(n\)
+letters of the product of \(b_j\) over their cycles of lengths \(j\).
+Indeed, the term with \(m_j\) cycles of length \(j\) in the exponential
+expansion has multiplier \(n!/\prod_j(j^{m_j}m_j!)\) after scaling,
+where \(\sum j m_j=n\). This counts orderings of the letters up to
+rotation of each cycle and permutation of cycles of equal size.
+In particular \(T_n\in\mathbb Z\).
+
+For \(n\ge p\), conjugate by a fixed \(p\)-cycle. Orbits of size \(p\)
+have constant weight and disappear modulo \(p\). A commuting permutation
+preserves the support of the cycle and restricts there to one of its
+powers, since the image of one letter determines the rest. The complement
+is unrestricted. The identity power fixes all \(p\) letters and every
+other power is a \(p\)-cycle, giving
+\begin{equation}\label{perm}
+ T_n\equiv (b_1^p+(p-1)b_p)T_{n-p}\equiv(b_1-b_p)T_{n-p}\pmod p .
+\end{equation}
+Now \(p\in B\) implies \(p\mid S_p\), so \(b_1-b_p\equiv c\not\equiv0\).
+Iteration gives \(T_{kp}\equiv c^k\bmod p\). Thus the full \(p\)-part
+of \((kp)!\) survives in the denominator. Take \(kp=p\lfloor N/p\rfloor\).
+There are no more multiples of \(p\) through \(N\), so this realizes
+the upper bound \(\nu_p(N!)\) from \(j!f_j\in\mathbb Z\) for \(j\le N\).
+This proves the formula and both conclusions about integrality.
+\hfill\(\square\)
+
+\section{Consequences for Hanna's series}
+\begin{corollary}
+For \(v=1,u=q,c=q-1\), both \(e(n)=n-1\) and \(e(n)=n\)
+give integral series for all integer \(q\).
+For \(e(n)=n\) and \(c=1\), the common denominators through degree \(N\)
+at \(q=3,4\) are respectively \(2^{\nu_2(N!)}\) and \(3^{\nu_3(N!)}\).
+\end{corollary}
+\begin{proof}
+In the first case \(B\) is empty. At \(q=1\) the series is \(1\),
+and at \(q=0\) it is \(1-x\) by the formal logarithm.
+For \(q\ne1\), \(S_n(q,1)=(q^n-1)/(q-1)\), so the exponent \(n-1\)
+recovers Hanna's conjecture, including A181316 and A180606 at \(3,2\)
+respectively. At \(2\), the coefficient of \(x^j\) in \(F'/F\) is
+\(b_{j+1}=(2^{j+1}-1)^j\), the term in A180602 \cite{h}.
+The exponent \(n\) gives \((q^n-1)^n/(q-1)^{n-1}\) as the weight
+in A155206 and A155210 \cite{old}. Replacing the divisor by
+\((q-1)^n\) sets \(c=1\), leaving exactly the prime \(2\) or \(3\)
+in \(B\), as claimed.
+\end{proof}
+
+\paragraph{Verification.}\raggedright
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S1/Recurrence/Algebraic/HannaA181316Integrality.lean#L228}{\texttt{HannaA181316Integrality.result}}
+(14 November 2026) proves the original \(q>1\) conjecture in every degree.
+In \href{https://github.com/VictorLiwentao/fc-palomar-proofs/blob/3a8fe0d8a06c4f0e3f352f78d86ac3a5d2cc16c7/FCPalomar/OeisA181316/Solution.lean#L785}{Li's Lean source} \cite{li},
+\texttt{integral\_iff\_of\_exponent} covers the integrality criterion for
+\(v=1\) under \eqref{ex} and the positivity hypothesis.
+\texttt{integral\_iff} specializes to \(n-1\),
+\texttt{conjecture} gives Hanna's original claim and
+\texttt{a155206\_integral} gives the exponent \(n\) identity for \(q\ne1\).
+The two-base denominator formula and \eqref{perm} are written proofs.
+The accompanying exact recurrence check covers both exponents through
+degree 24 for \(-3\le u,v,c\le3\).\par
+\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil
+
+\begin{thebibliography}{9}
+\bibitem{h} P.~D. Hanna, \href{https://oeis.org/history?seq=A181316}{OEIS A181316},
+Comments, revision 1 (10 November 2010), unchanged in revision 6.
+See also \href{https://oeis.org/A180606}{A180606} and
+\href{https://oeis.org/A180602}{A180602}, Name fields (2010).
+\bibitem{li} W. Li, \emph{OEIS A181316 and A180606: Hanna's \(q\)-integer power
+conjecture, with the sharp form}, Solution.lean, lines 785--862
+(15 November 2026), \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000009-v1.json}{Palomar Registry, 5 December 2026, entry 000009 v1}.
+\bibitem{d} J. Byszewski, G. Graff and T. Ward,
+\emph{Dold sequences, periodic points, and dynamics},
+\href{https://doi.org/10.1112/blms.12531}{Bull. Lond. Math. Soc. 53 (2021), 1263--1298}.
+\href{https://arxiv.org/abs/2007.04031v4}{arXiv:2007.04031v4}, pp.~6--8.
+\bibitem{old} P.~D. Hanna, \href{https://oeis.org/A155206}{OEIS A155206}
+and \href{https://oeis.org/A155210}{A155210}, Comments (4 February 2009).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

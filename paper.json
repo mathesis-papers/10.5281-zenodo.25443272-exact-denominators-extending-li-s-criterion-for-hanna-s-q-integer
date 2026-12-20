@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70388,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "2c32e96a41d5848b1063890bef43e17180e945b1d80e9f79de2e3392d2b5401a",
+      "sha256": "2c32e96a41d5848b1063890bef43e17180e945b1d80e9f79de2e3392d2b5401a"
+    },
+    "source": {
+      "bytes": 7647,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "cd0341b9539b01cd4ccbb59b51fac271cb6215f4e1292650af59c20c1a96fa38",
+      "sha256": "cd0341b9539b01cd4ccbb59b51fac271cb6215f4e1292650af59c20c1a96fa38"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Wentao Li's multiplier criterion (15 November 2026, integral_iff) for Paul D. Hanna's integrality conjecture (OEIS A181316, revision 1, Comments) by determining the least common denominator through every degree. For two integer bases, each prime dividing their difference and missing from the multiplier contributes its full power in the factorial of the degree bound. All other primes cancel by the Dold congruences. Conjugation by a prime cycle proves sharpness.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c041874f4640568d7ab9fc8f5108761372dfd605",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S1/Recurrence/Algebraic/HannaA181316Integrality.lean#L228"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70388,
+      "sha256": "2c32e96a41d5848b1063890bef43e17180e945b1d80e9f79de2e3392d2b5401a",
+      "url": "/api/v1/collected-papers/hanna181316/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T08:03:19.564437777Z",
+    "record": "hanna181316",
+    "repository_name": "10.5281-zenodo.25443272-exact-denominators-extending-li-s-criterion-for-hanna-s-q-integer",
+    "source": {
+      "bytes": 7647,
+      "sha256": "cd0341b9539b01cd4ccbb59b51fac271cb6215f4e1292650af59c20c1a96fa38",
+      "url": "/api/v1/collected-papers/hanna181316/files/source?version=2"
+    },
+    "title": "Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T08:03:19.564437777Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hanna181316"
+  }
+}

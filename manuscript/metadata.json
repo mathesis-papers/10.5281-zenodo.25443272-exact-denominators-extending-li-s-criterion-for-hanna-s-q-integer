@@ -1,0 +1,23 @@
+{
+  "id": "hanna181316",
+  "revision": 2,
+  "problem_ids": [
+    "hanna181316"
+  ],
+  "topic": "Common denominators of formal exponentials with geometric-sum weights",
+  "title": "Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Wentao Li's multiplier criterion (15 November 2026, integral_iff) for Paul D. Hanna's integrality conjecture (OEIS A181316, revision 1, Comments) by determining the least common denominator through every degree. For two integer bases, each prime dividing their difference and missing from the multiplier contributes its full power in the factorial of the degree bound. All other primes cancel by the Dold congruences. Conjugation by a prime cycle proves sharpness.",
+  "summary": "HannaA181316Integrality.result proves integrality for q > 1. Wentao Li's integral_iff_of_exponent gives the one-base multiplier criterion. The written proof gives the exact denominators for two bases, including the fractional variants of A155206 and A155210.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c041874f4640568d7ab9fc8f5108761372dfd605/D5/S1/Recurrence/Algebraic/HannaA181316Integrality.lean#L228"
+}

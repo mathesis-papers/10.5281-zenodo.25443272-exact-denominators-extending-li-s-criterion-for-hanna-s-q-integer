@@ -5,13 +5,15 @@
 We extend Wentao Li's multiplier criterion (15 November 2026, integral_iff) for Paul D. Hanna's integrality conjecture (OEIS A181316, revision 1, Comments) by determining the least common denominator through every degree. For two integer bases, each prime dividing their difference and missing from the multiplier contributes its full power in the factorial of the degree bound. All other primes cancel by the Dold congruences. Conjugation by a prime cycle proves sharpness.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25443273](https://doi.org/10.5281/zenodo.25443273)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25443272](https://doi.org/10.5281/zenodo.25443272)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hanna181316](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna181316?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna181316?version=2
+Haobo Ma, Wenlin Zhang (2026). Exact Denominators Extending Li's Criterion for Hanna's q-Integer Integrality Conjecture. Mathesis, version 2. https://doi.org/10.5281/zenodo.25443273
 
 ## Statement progress
 
